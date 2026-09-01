@@ -7,7 +7,7 @@
 *Frontend background (React) → Now building scalable Python backends for B2B optimization (routing, resource planning, task assignment)*
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Coming_soon-8A2BE2?style=flat)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aysegul--tulumtas-0A66C2?logo=linkedin)](https://linkedin.com/in/aysegul-tulumtas)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-aysegul--tulumtas-0A66C2?logo=linkedin)]([https://linkedin.com/in/aysegul-tulumtas](https://www.linkedin.com/in/aysegul-tulumtas-379492149/))
 [![Email](https://img.shields.io/badge/Email-aysegultulumtas@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:aysegultulumtas@gmail.com)
 [![Location](https://img.shields.io/badge/Ankara-Turkey-FF6B6B?logo=googlemaps)](#)
 
@@ -103,7 +103,7 @@ Documenting my journey from `print("hello")` to production backend:
 
 ### 📫 Let's Connect
 
-- **LinkedIn:** [linkedin.com/in/aysegul-tulumtas](https://linkedin.com/in/aysegul-tulumtas)
+- **LinkedIn:** [linkedin.com/in/aysegul-tulumtas]([https://linkedin.com/in/aysegul-tulumtas](https://www.linkedin.com/in/aysegul-tulumtas-379492149/))
 - **Email:** aysegultulumtas@gmail.com
 - **Location:** Ankara, Turkey (Open to Remote — Global)
 
