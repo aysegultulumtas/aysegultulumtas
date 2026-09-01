@@ -103,7 +103,7 @@ Documenting my journey from `print("hello")` to production backend:
 
 ### 📫 Let's Connect
 
-- **LinkedIn:** [linkedin.com/in/aysegul-tulumtas]([https://linkedin.com/in/aysegul-tulumtas](https://www.linkedin.com/in/aysegul-tulumtas-379492149/))
+- **LinkedIn:** [[linkedin.com/in/aysegul-tulumtas](https://www.linkedin.com/in/aysegul-tulumtas-379492149/)]([https://linkedin.com/in/aysegul-tulumtas](https://www.linkedin.com/in/aysegul-tulumtas-379492149/))
 - **Email:** aysegultulumtas@gmail.com
 - **Location:** Ankara, Turkey (Open to Remote — Global)
 
