@@ -75,20 +75,7 @@ I combine hands-on React/JavaScript experience with growing Python expertise (RE
 
 ### 📚 Currently Building — Python to Backend in Public
 
-Documenting my journey from `print("hello")` to production backend:
 
-```python
-# Learning path — follow along: /python-egitim-kutuphanesi
-01 ✅ Fundamentals → 02 🔄 Conditions & Loops → 03 ⏳ Functions & Lists
-→ 04 ⏳ File I/O & Errors → 05 ⏳ OOP → 06 ⏳ Capstone
-→ FastAPI + Pydantic → PostgreSQL + SQLAlchemy (async) → Docker → Redis/RQ + OR-Tools
-```
-
-**Principles:** Isolated 15-line practices · Line-by-line `# comments` · `Type Hints + Try/Except` from day one · No copy-paste giants
-
-🔗 **Repo:** [python-egitim-kutuphanesi](./python-egitim-kutuphanesi/) — star if you're learning too ⭐
-
----
 
 ### 📊 GitHub Stats
 
