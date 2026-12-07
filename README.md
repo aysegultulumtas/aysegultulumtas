@@ -1,105 +1,40 @@
-<div align="center">
+# Ayşegül Tulumtaş
 
-# Hi, I'm Ayşegül Tulumtaş 👋
+Junior backend developer (Python), building scheduling and dispatch systems.
 
-**Computer Engineer → Backend & Systems Engineering**
+I work on the part of B2B software where operations meet constraints: who does which job, when, and in what order. My focus is FastAPI services on PostgreSQL, background workers, and optimization with Google OR-Tools. I started out building React interfaces, so I work comfortably across the API and the UI.
 
-*Frontend background (React) → Now building scalable Python backends for B2B optimization (routing, resource planning, task assignment)*
+Ankara, Türkiye · Open to remote and on-site backend roles
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Coming_soon-8A2BE2?style=flat)](#)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-aysegul--tulumtas-0A66C2?logo=linkedin)]([https://linkedin.com/in/aysegul-tulumtas](https://www.linkedin.com/in/aysegul-tulumtas-379492149/))
-[![Email](https://img.shields.io/badge/Email-aysegultulumtas@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:aysegultulumtas@gmail.com)
-[![Location](https://img.shields.io/badge/Ankara-Turkey-FF6B6B?logo=googlemaps)](#)
+[LinkedIn](https://www.linkedin.com/in/aysegul-tulumtas-379492149/) · [Email](mailto:aysegultulumtas@gmail.com)
 
-</div>
+## Featured project
 
----
+### [dispatch_engine](https://github.com/aysegultulumtas/dispatch_engine)
 
-### 👩‍💻 About Me
+A dispatch system for field-service teams. Dispatchers plan the crew's day on one board, an optimizer books the waiting jobs and explains each booking, and technicians run their day from a phone.
 
-> Computer Engineering @ Erciyes University (Grad: July 2026) — transitioning from frontend-heavy roles into **scalable backend architecture**.
+- Plans each day as a vehicle routing problem with time windows (OR-Tools). On the demo day (40 jobs, 8 technicians) it booked 37 jobs against 35 for one-at-a-time dispatch, with about half the driving (174 km vs 332 km).
+- Runs optimization in a Redis/RQ worker so heavy computation never blocks the API, and reports why each unassigned job could not be booked.
+- Treats the solver's plan as advice: every booking is checked again against the same rules as a manual one, under row locks, so two dispatchers cannot book the same hour.
+- Modular monolith: FastAPI, PostgreSQL (SQLAlchemy 2.0 async, Alembic), role-based auth, idempotent writes, rate limiting, Server-Sent Events.
+- React/TypeScript operations console with a drag-and-drop board and map view, plus a mobile technician view.
+- 168 backend tests in GitHub Actions against real PostgreSQL and Redis; `mypy --strict`; one `docker compose` stack.
 
-I combine hands-on React/JavaScript experience with growing Python expertise (REST APIs, OOP, system design). Passionate about the *big picture*: how business logic, data flow, and B2B SaaS operations connect. Former **TÜBİTAK Deneyap Instructor** — I love simplifying complex systems.
+### Other work
 
-**Goal:** Remote B2B SaaS engineer building **modular monoliths** that evolve into microservices — with optimization engines (OR-Tools + queues) at their core.
+- [smart-home-dashboard](https://github.com/aysegultulumtas/smart-home-dashboard): a React single-page app simulating a smart home, with a 2D floor plan and Turkish voice commands (Web Speech API).
 
-**Open to:** Backend internships · Junior Backend roles · B2B SaaS projects
+## Stack
 
----
+- **Backend:** Python, FastAPI, Pydantic, PostgreSQL, SQLAlchemy, Alembic, Redis/RQ, Google OR-Tools
+- **Tooling:** Docker, Docker Compose, GitHub Actions, pytest, Git
+- **Frontend:** TypeScript, React, JavaScript, HTML/CSS
 
-### 🛠️ Tech Stack
+## Experience
 
-**Backend & Systems**
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+- **Frontend Engineering Intern**, Youreye Teknoloji, Ankara · Aug 2026
+- **Technology & Coding Instructor**, TÜBİTAK Deneyap Technology Workshops · Jan 2026 – Apr 2026
+- **Software Intern**, RK Soft, ODTÜ Teknokent, Ankara · Dec 2024 – Jan 2025
 
-**Frontend**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-
-**Core:** `Data Structures` · `Algorithms` · `OOP` · `System Architecture` · `REST APIs` · `Async Programming`
-
----
-
-### 💼 Experience
-
-**🧑‍🏫 Technology & Coding Instructor — TÜBİTAK Deneyap** `Jan 2026 – Present`
-- Mentored high school students in programming, robotics & algorithmic thinking
-- Translated complex logic flows into digestible concepts — sharpened technical communication
-
-**💻 Software Intern — RK Soft, ODTÜ Teknokent** `Dec 2024 – Jan 2025`
-- Built responsive React apps with reusable components & clean architecture
-- Integrated REST APIs with async data flow
-- Collaborated in agile/Git workflows on production code
-
----
-
-### 🚀 Featured Project
-
-#### 🏠 Smart Home Ecosystem Dashboard — *React + Web Speech API*
-> Centralized SPA simulating a smart home — real-time device control via 2D floor plan
-
-- Global state with **React Context API** (energy / security / automation modules, no prop drilling)
-- **Web Speech API** — Turkish voice commands, event-driven logic
-- Responsive, component-based architecture
-
-`React` `Context API` `SPA` `Web Speech API` `Responsive Design`
-→ *Now rebuilding core logic as Python backend + optimization engine*
-
----
-
-### 📚 Currently Building — Python to Backend in Public
-
-
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-![Aysegul's GitHub stats](https://github-readme-stats.vercel.app/api?username=aysegultulumtas&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aysegultulumtas&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-### 📫 Let's Connect
-
-- **LinkedIn:** [(https://www.linkedin.com/in/aysegul-tulumtas-379492149/))
-- **Email:** aysegultulumtas@gmail.com
-- **Location:** Ankara, Turkey (Open to Remote — Global)
-
-> *“Frontend taught me how users see the system. Backend teaches me how the system actually works.”*
-
----
-
-<div align="center">
-
-⭐ **If you're also transitioning to backend, let's connect and learn together!**
-
-</div>
+**B.Sc. Computer Engineering**, Erciyes University · 2026
