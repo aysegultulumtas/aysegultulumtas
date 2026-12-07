@@ -23,7 +23,15 @@ A dispatch system for field-service teams. Dispatchers plan the crew's day on on
 
 ### Other work
 
-- [smart-home-dashboard](https://github.com/aysegultulumtas/smart-home-dashboard): a React single-page app simulating a smart home, with a 2D floor plan and Turkish voice commands (Web Speech API).
+#### [smart-home-dashboard](https://github.com/aysegultulumtas/smart-home-dashboard-new) · [live demo](https://aysegultulumtas.github.io/smart-home-dashboard-new/)
+
+A smart home control panel driven by a simulation engine and a rule engine that run entirely in the browser, with no backend.
+
+- Simulates the house minute by minute: outdoor temperature follows a daily curve, indoor temperature is driven by the thermostat and AC, and air quality, appliance power draw and motion/door sensor events change over time. The step is a pure, seeded function inside the reducer, so the same seed always gives the same result and the model is unit-tested.
+- Rule engine in the form `trigger → conditions (AND/OR) → actions`, with time, sensor-event and edge-triggered threshold triggers (a threshold rule fires once when the value crosses, not on every tick). Rules are created and edited in the UI, and every firing is written to an activity log.
+- Energy analytics: per-device power model, 24-hour and daily consumption charts, cost in TRY and eco-mode savings.
+- Turkish voice commands ("mutfak ışığını aç") through the Web Speech API, parsed by a pure, tested function.
+- React 18, TypeScript (strict), Vite, Tailwind CSS, Recharts. 52 Vitest tests with coverage thresholds, ESLint with accessibility rules, and GitHub Actions CI that deploys to GitHub Pages.
 
 ## Stack
 
