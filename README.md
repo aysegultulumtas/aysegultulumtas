@@ -1,25 +1,27 @@
 # Ayşegül Tulumtaş
 
-Junior backend developer (Python), building scheduling and dispatch systems.
+Computer engineer and junior backend developer (Python). I build software for field-service operations.
 
 I work on the part of B2B software where operations meet constraints: who does which job, when, and in what order. My focus is FastAPI services on PostgreSQL, background workers, and optimization with Google OR-Tools. I started out building React interfaces, so I work comfortably across the API and the UI.
 
-Ankara, Türkiye · Open to remote and on-site backend roles
+Ankara, Türkiye · Open to junior backend, integration and application support roles, on-site or remote
 
 [LinkedIn](https://www.linkedin.com/in/aysegul-tulumtas-379492149/) · [Email](mailto:aysegultulumtas@gmail.com)
 
 ## Featured project
 
-### [dispatch_engine](https://github.com/aysegultulumtas/dispatch_engine)
+### [dispatch_engine](https://github.com/aysegultulumtas/dispatch_engine) · [live demo](https://140-86-208-183.sslip.io)
 
-A dispatch system for field-service teams. Dispatchers plan the crew's day on one board, an optimizer books the waiting jobs and explains each booking, and technicians run their day from a phone.
+A dispatch system for field-service teams (heating, plumbing, electrical, appliance repair). The office plans the crew's day on one board, an optimizer books the waiting jobs and explains the result, and technicians run their day from a phone. The demo's sign-in page lists the accounts to try.
 
-- Plans each day as a vehicle routing problem with time windows (OR-Tools). On the demo day (40 jobs, 8 technicians) it booked 37 jobs against 35 for one-at-a-time dispatch, with about half the driving (174 km vs 332 km).
-- Runs optimization in a Redis/RQ worker so heavy computation never blocks the API, and reports why each unassigned job could not be booked.
-- Treats the solver's plan as advice: every booking is checked again against the same rules as a manual one, under row locks, so two dispatchers cannot book the same hour.
-- Modular monolith: FastAPI, PostgreSQL (SQLAlchemy 2.0 async, Alembic), role-based auth, idempotent writes, rate limiting, Server-Sent Events.
-- React/TypeScript operations console with a drag-and-drop board and map view, plus a mobile technician view.
-- 168 backend tests in GitHub Actions against real PostgreSQL and Redis; `mypy --strict`; one `docker compose` stack.
+[![Dispatcher board: waiting jobs on the left, one timeline row per technician](https://raw.githubusercontent.com/aysegultulumtas/dispatch_engine/main/docs/images/board.png)](https://github.com/aysegultulumtas/dispatch_engine)
+
+- **Planning:** each day is solved as a vehicle routing problem with time windows (OR-Tools). On the demo day (40 jobs, 8 technicians) it books 37 jobs, against 33 when each job goes to the nearest technician, with about a quarter less driving per job. The data is synthetic and drive times are straight-line estimates.
+- **Explained and checked:** every booking is checked again under row locks, by the same rules as a manual one, so two dispatchers cannot book the same hour. Each job left waiting says which rule stopped it.
+- **Around the visit:** customers and their appliances, periodic maintenance, printable service slips, payments, reports and CSV import, in English and Turkish.
+- **Backend:** a FastAPI modular monolith on PostgreSQL (SQLAlchemy 2.0 async, Alembic), with optimizer runs in a Redis/RQ worker, role-based sign-in, idempotent writes and live updates over Server-Sent Events.
+- **Web app:** React and TypeScript, with a drag-and-drop board, a map and a mobile technician view. Its code is in a private repository; the demo runs it.
+- **Delivery:** 370 backend tests against real PostgreSQL and Redis, `mypy --strict`, and GitHub Actions that deploys each commit on `main` once CI passes.
 
 ### Other work
 
