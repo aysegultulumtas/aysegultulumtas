@@ -22,6 +22,7 @@ A dispatch system for field-service teams (heating, plumbing, electrical, applia
 - **Backend:** a FastAPI modular monolith on PostgreSQL (SQLAlchemy 2.0 async, Alembic), with optimizer runs in a Redis/RQ worker, role-based sign-in, idempotent writes and live updates over Server-Sent Events.
 - **Web app:** React and TypeScript, with a drag-and-drop board, a map and a mobile technician view. Its code is in a private repository; the demo runs it.
 - **Delivery:** 370 backend tests against real PostgreSQL and Redis, `mypy --strict`, and GitHub Actions that deploys each commit on `main` once CI passes.
+- **How it was built:** I wrote most of the code with Claude, and the commits say so.
 
 ### Other work
 
